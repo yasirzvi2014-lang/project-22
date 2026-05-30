@@ -1,0 +1,20 @@
+
+<html>
+    <body>
+
+        <p id="demo"></p>
+
+        <script>
+        function sum() {
+            return arguments[0] + arguments[1] + arguments[2];
+        }
+
+        document.getElementById("demo").innerHTML =
+            "Sum = " + sum(10, 20, 30) + "<br>" +
+            "Sin 30 = " + Math.sin(0.5236) + "<br>" +
+            "Cos 30 = " + Math.cos(0.5236) + "<br>" +
+            "Tan 30 = " + Math.tan(0.5236);
+        </script>
+
+    </body>
+</html>
